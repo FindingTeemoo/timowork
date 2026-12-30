@@ -59,6 +59,11 @@ const figurines = [
     title: 'One Piece Marine',
     image: '/images/one-piece-marine/IMG_1545.jpg',
     link: '/figurines/one-piece-marine'
+  },
+  {
+    title: 'BANDAI 1/100 MG GUNDAM BALL VERSION',
+    image: '/images/robot-figurine/IMG_1824.jpg',
+    link: '/figurines/robot-figurine'
   }
 ];
 

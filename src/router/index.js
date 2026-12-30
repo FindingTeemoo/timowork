@@ -9,6 +9,7 @@ import Figurines from '../components/Figurines.vue'
 import DripMonster from '../components/DripMonster.vue'
 import OnePieceMarine from '../components/OnePieceMarine.vue'
 import MonsterHunter from '../components/MonsterHunter.vue'
+import RobotFigurine from '../components/RobotFigurine.vue'
 import Gallery from '../components/Gallery.vue'
 import Contact from '../components/Contact.vue'
 
@@ -62,6 +63,11 @@ const routes = [
     path: '/figurines/monster-hunter',
     name: 'MonsterHunter',
     component: MonsterHunter
+  },
+  {
+    path: '/figurines/robot-figurine',
+    name: 'RobotFigurine',
+    component: RobotFigurine
   },
   {
     path: '/gallery',
